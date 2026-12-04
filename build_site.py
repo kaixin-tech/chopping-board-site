@@ -190,6 +190,7 @@ def HEADER(d):
     <a href="__D__index.html#boards">The Board</a>
     <a href="__D__index.html#colours">Colours</a>
     <a href="__D__index.html#guides">Buying Guides</a>
+    <a href="__D__blog/index.html">Blog</a>
     <a href="__D__customisation.html">Customisation</a>
     <a href="__D__factory.html">Factory</a>
   </div>
@@ -200,6 +201,7 @@ def HEADER(d):
     <a href="__D__index.html#boards">The Board</a>
     <a href="__D__index.html#colours">Colours</a>
     <a href="__D__index.html#guides">Buying Guides</a>
+    <a href="__D__blog/index.html">Blog</a>
     <a href="__D__customisation.html">Customisation</a>
     <a href="__D__factory.html">Factory</a>
     <a href="__D__contact.html">Send Inquiry</a>
@@ -221,6 +223,7 @@ def FOOTER(d):
       <a href="__D__customisation.html">Customisation</a>
       <a href="__D__factory.html">Factory &amp; Capacity</a>
       <a href="__D__index.html#guides">Buying Guides</a>
+      <a href="__D__blog/index.html">Blog</a>
       <a href="__D__contact.html">Contact</a>
     </div>
     <div><h4>Get in Touch</h4>
@@ -778,7 +781,7 @@ custom_body = """<section class="page-head"><div class="container">
 
   <div class="split"><div><div class="kicker">02 &middot; Logo</div><h2>Your logo, moulded or printed</h2>
     <p>We can mould your logo into the board during pressing, or print it on the surface. Moulding gives a permanent mark that cannot rub off; printing allows finer detail and multi-colour artwork. Which one suits depends on your design and the look you want on shelf.</p>
-    <ul class="checklist"><li><span class="ck">&#10003;</span><span>Logo moulding from 1,000 pcs</span></li><li><span class="ck">&#10003;</span><span>Logo printing from 1,000 pcs</span></li><li><span class="ck">&#10003;</span><span>We can advise on the best method for your artwork</span></li></ul></div>
+    <ul class="checklist"><li><span class="ck">&#10003;</span><span>Logo moulding from 1,000 pcs</span></li><li><span class="ck">&#10003;</span><span>Logo printing from 1,000 pcs</span></li><li><span class="ck">&#10003;</span><span>We can advise on a suitable method for your artwork</span></li></ul></div>
     <div class="media"><img src="{{IMG:custom_prep}}" alt="Reusable rice husk cutting board for everyday meal prep" loading="lazy"></div></div>
 
   <div class="split"><div class="media"><img src="{{IMG:custom_clean}}" alt="Rice husk chopping board rinsed clean under running water" loading="lazy"></div>
@@ -912,6 +915,172 @@ PAGES.append(("contact.html",
      breadcrumb([("Home","index.html"),("Contact","contact.html")])],
     contact_body, 0, "story"))
 
+
+# ============ BLOG ============
+# Product-knowledge articles, British English, cm units, B2B retail/foodservice buyers.
+# Do NOT copy main-site blog text (project rule: no duplicate content across the two sites).
+
+blog_index_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Blog</div>
+  <div class="sec-head left"><div class="kicker">Blog</div>
+  <h1>Notes from the workshop.</h1>
+  <p class="sec-sub">Practical reading on rice husk chopping boards &mdash; care, sizing and food-safety practice for retail brands, distributors and food businesses in the UK, Australia and New Zealand.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container">
+  <div class="grid cards3">
+    <a class="card" href="caring-for-rice-husk-chopping-board.html"><div class="thumb"><img src="{{IMG:care}}" alt="Rice husk chopping board being rinsed clean" loading="lazy"></div><div class="body"><div class="kicker">Care &amp; Cleaning</div><h3>How to Look After a Rice Husk Chopping Board</h3><p>Daily washing, a standard dishwasher cycle, and the few habits that keep a board flat and fresh.</p><span class="card-more">Read the article &rarr;</span></div></a>
+    <a class="card" href="choosing-chopping-board-size.html"><div class="thumb"><img src="{{IMG:custom_dimensions}}" alt="Rice husk chopping boards in different sizes" loading="lazy"></div><div class="body"><div class="kicker">Sizing</div><h3>Choosing the Right Chopping Board Size</h3><p>How to match board dimensions to kitchen tasks, packaging and shelf space, with sizes in cm.</p><span class="card-more">Read the article &rarr;</span></div></a>
+    <a class="card" href="colour-coded-boards-haccp.html"><div class="thumb"><img src="{{IMG:colours7}}" alt="Colour-coded rice husk chopping boards" loading="lazy"></div><div class="body"><div class="kicker">Food Safety</div><h3>Colour-Coded Boards in a HACCP Kitchen</h3><p>Why colour coding works, how to set up a practical system, and what buyers should check before ordering.</p><span class="card-more">Read the article &rarr;</span></div></a>
+  </div>
+  <div class="note" style="margin-top:26px"><h3 style="margin-top:0">Buying for resale?</h3>
+  <p style="margin-bottom:0">Alongside these notes, we can send the spec sheet, MOQ and sample photos for the natural, coloured and anti-slip boards. <a href="../contact.html">Send an inquiry</a> and we will reply in writing.</p></div>
+</div></section>
+""" + cta("Want the specs behind the boards?",
+    "Ask for the spec sheet, MOQ and sample photos &mdash; we will send them by email so your team can review them in writing.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_WHOLESALE, "btn ghost")], d="../")
+
+PAGES.append(("blog/index.html",
+    "Blog | Rice Husk Chopping Board Notes | Kaixin",
+    "Practical articles on rice husk chopping boards: care and cleaning, choosing sizes in cm, and colour-coded boards for HACCP kitchens. For UK, AU and NZ buyers.",
+    "rice husk chopping board blog, how to clean rice husk board, chopping board sizes cm, colour coded chopping boards HACCP",
+    "blog/index.html",
+    [web_schema("Blog - Rice Husk Chopping Board Notes", WWW + "blog/index.html", "Practical articles on rice husk chopping boards for retail and foodservice buyers."),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html")])],
+    blog_index_body, 1, "care"))
+
+# ---------- BLOG 1: CARE & CLEANING ----------
+care_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Blog</a> &nbsp;/&nbsp; Care &amp; Cleaning</div>
+  <div class="sec-head left"><div class="kicker">Care &amp; Cleaning</div>
+  <h1>How to Look After a Rice Husk Chopping Board</h1>
+  <p class="sec-sub">A short, practical routine for daily washing, deeper cleaning and storage &mdash; written for kitchens that use boards every day and for retailers advising their own customers.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container prose">
+  <div class="split"><div><h2 style="margin-top:0">Daily care is simple</h2>
+  <p>A rice husk board needs no special treatment. After use, rinse it under warm water with a little mild washing-up liquid and a soft cloth or sponge. The dense surface does not hold on to moisture the way an end-grain wooden board can, so a quick wash and a dry with a clean towel is normally enough.</p>
+  <ul class="checklist"><li><span class="ck">&#10003;</span><span>Wash with warm water and mild washing-up liquid after each session</span></li><li><span class="ck">&#10003;</span><span>Dry upright or lay flat in a well-ventilated spot</span></li><li><span class="ck">&#10003;</span><span>For a deeper clean, a standard dishwasher cycle is acceptable</span></li></ul></div>
+  <div class="media"><img src="../assets/img/warm/rinse.jpg" alt="Rice husk chopping board rinsed under running water" loading="lazy"></div></div>
+
+  <h2>Habits that keep a board in good shape</h2>
+  <p>A few small steps make a visible difference over months of use. Avoid leaving a board standing in standing water, and keep it away from direct heat sources such as a hob or a hot oven tray. Use a separate board for raw meat and ready-to-eat food, even when both boards are the same material &mdash; colour coding makes that easy to enforce.</p>
+  <div class="note"><h3 style="margin-top:0">On odours and stains</h3>
+  <p style="margin-bottom:0">For strong-smelling ingredients, wash promptly and dry thoroughly. If a board picks up a smell, leave it to air in a dry place between uses. Avoid harsh bleach solutions, which can affect the surface finish.</p></div>
+
+  <h3>What to tell your customers</h3>
+  <p>If you sell these boards, the care message is easy to pass on: wash, dry, store flat or upright, and use a standard dishwasher cycle when convenient. We can send care-sheet wording and the spec sheet together so your listing and packaging stay consistent. <a href="../contact.html">Ask for both</a>.</p>
+</div></section>
+""" + cta("Need care-sheet wording for your listing?",
+    "Ask for the spec sheet and sample photos, and we will include the care wording we use for UK, AU and NZ customers.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_WHOLESALE, "btn ghost")], d="../")
+
+PAGES.append(("blog/caring-for-rice-husk-chopping-board.html",
+    "How to Look After a Rice Husk Chopping Board | Kaixin",
+    "How to wash, dry and store a rice husk chopping board, including dishwasher guidance and practical care tips for kitchens and retailers.",
+    "how to clean rice husk chopping board, rice husk board care, is rice husk board dishwasher safe, chopping board maintenance",
+    "blog/caring-for-rice-husk-chopping-board.html",
+    [article_schema("How to Look After a Rice Husk Chopping Board",
+        WWW + "blog/caring-for-rice-husk-chopping-board.html",
+        "Daily care, deeper cleaning and storage guidance for rice husk chopping boards.", date="2026-12-04"),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Care & Cleaning","blog/caring-for-rice-husk-chopping-board.html")])],
+    care_body, 1, "care"))
+
+# ---------- BLOG 2: SIZING ----------
+size_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Blog</a> &nbsp;/&nbsp; Sizing</div>
+  <div class="sec-head left"><div class="kicker">Sizing</div>
+  <h1>Choosing the Right Chopping Board Size</h1>
+  <p class="sec-sub">Board size is a practical decision, not a styling one. Here is how to think about prep space, storage and shelf footprint &mdash; with dimensions in cm for UK, Australian and New Zealand buyers.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container prose">
+  <div class="split"><div><h2 style="margin-top:0">Start with the task</h2>
+  <p>A board that is too small means ingredients end up on the worktop. One that is too large is awkward to lift, wash and store. Match the board to what it will actually do: a large board for family prep and carving, a mid-size board for everyday chopping, and a compact board for small kitchens, lunchboxes or serving.</p>
+  <ul class="checklist"><li><span class="ck">&#10003;</span><span>Large boards suit batch prep, carving and shared kitchens</span></li><li><span class="ck">&#10003;</span><span>Mid-size boards cover everyday household use</span></li><li><span class="ck">&#10003;</span><span>Compact boards fit small worktops, caravans and serving duties</span></li></ul></div>
+  <div class="media"><img src="../assets/img/warm/colours-4.png" alt="Rice husk chopping boards in several sizes" loading="lazy"></div></div>
+
+  <h2>A useful starting set in cm</h2>
+  <div class="compare-wrap"><table class="spec-table">
+    <tr><th>Size</th><th>Dimensions</th><th>Typical use</th></tr>
+    <tr><td>Large</td><td>46 &times; 34 cm</td><td>Family prep, carving, buffet and serving</td></tr>
+    <tr><td>Medium</td><td>40 &times; 28 cm</td><td>Everyday chopping for two to four people</td></tr>
+    <tr><td>Small</td><td>30 &times; 23 cm</td><td>Small kitchens, sandwiches, children's lunches</td></tr>
+  </table></div>
+  <p>These are the sizes we most often supply in the coloured range. Standard thickness is 8.5 mm, and other sizes and thicknesses can be made to order for brand customers &mdash; ask us for the current range before you fix a listing.</p>
+
+  <div class="split"><div class="media"><img src="../assets/img/warm/custom-dimensions.jpg" alt="Custom size options for rice husk chopping boards" loading="lazy"></div>
+  <div><h3>Think about the shelf and the carton</h3>
+  <p>For retail buyers, board size drives the packaging size, the carton count and the shelf footprint. A set of two or three nested sizes often sells better than a single large board, because it answers more kitchens with one SKU. If you are building a range, decide the carton and shelf constraints first, then work back to the board dimensions.</p></div></div>
+
+  <div class="note"><h3 style="margin-top:0">Custom sizes</h3>
+  <p style="margin-bottom:0">Custom sizes, thicknesses and shapes are available for OEM orders. Send us the dimensions you have in mind and we will confirm what is practical for the moulding tools.</p></div>
+</div></section>
+""" + cta("Planning a board range?",
+    "Ask for the spec sheet, MOQ and sample photos so you can compare sizes before you commit to a listing.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_WHOLESALE, "btn ghost")], d="../")
+
+PAGES.append(("blog/choosing-chopping-board-size.html",
+    "Choosing the Right Chopping Board Size (cm) | Kaixin",
+    "How to choose rice husk chopping board sizes for home and retail, with common dimensions in cm, guidance on thickness and notes on custom sizes.",
+    "chopping board sizes cm, what size chopping board, rice husk board dimensions, custom chopping board size OEM",
+    "blog/choosing-chopping-board-size.html",
+    [article_schema("Choosing the Right Chopping Board Size",
+        WWW + "blog/choosing-chopping-board-size.html",
+        "A practical guide to chopping board sizes in cm for kitchens and retail ranges.", date="2026-12-04"),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Sizing","blog/choosing-chopping-board-size.html")])],
+    size_body, 1, "custom_dimensions"))
+
+# ---------- BLOG 3: HACCP COLOUR CODING ----------
+haccp_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Blog</a> &nbsp;/&nbsp; Food Safety</div>
+  <div class="sec-head left"><div class="kicker">Food Safety</div>
+  <h1>Colour-Coded Boards in a HACCP Kitchen</h1>
+  <p class="sec-sub">Colour coding is a simple control that helps separate raw meat, cooked food, vegetables and allergens. Here is how to set it up, and what to check when you buy boards for a food business.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container prose">
+  <div class="split"><div><h2 style="margin-top:0">Why colour coding works</h2>
+  <p>In a busy kitchen, a written rule is easy to forget and hard to check. A colour makes the rule visible: the board itself tells the user which task it belongs to. Colour-coded boards are a common control in HACCP-based food-safety systems, reducing the chance of raw and ready-to-eat food crossing paths.</p>
+  <ul class="checklist"><li><span class="ck">&#10003;</span><span>Give each food group a fixed colour and train the whole team on it</span></li><li><span class="ck">&#10003;</span><span>Store boards so the colour stays visible at the point of use</span></li><li><span class="ck">&#10003;</span><span>Keep spare boards of each colour so a worn board can be swapped out</span></li></ul></div>
+  <div class="media"><img src="../assets/img/warm/colours-7.png" alt="Colour-coded rice husk chopping boards" loading="lazy"></div></div>
+
+  <h2>A practical colour plan</h2>
+  <div class="compare-wrap"><table class="spec-table">
+    <tr><th>Task</th><th>Suggested colour</th><th>Note</th></tr>
+    <tr><td>Raw meat and poultry</td><td>Red</td><td>Keep strictly separate from ready-to-eat foods</td></tr>
+    <tr><td>Cooked food</td><td>Blue</td><td>Use only after cooking has finished</td></tr>
+    <tr><td>Fruit and vegetables</td><td>Green</td><td>Includes salad preparation</td></tr>
+    <tr><td>Allergen preparation</td><td>Purple</td><td>Dedicated board where allergen control is required</td></tr>
+  </table></div>
+  <p>The exact colours are a site decision &mdash; what matters is that the scheme is documented, understood and followed consistently. Confirm the colours required in your own food-safety plan before placing an order.</p>
+
+  <div class="split"><div class="media"><img src="../assets/img/warm/feature-moulded.png" alt="Moulded rice husk chopping board with a dense surface" loading="lazy"></div>
+  <div><h3>What to check before ordering</h3>
+  <p>For a colour-coded set, ask whether the colour runs through the board or is only a surface finish, and whether the same colour can be supplied across different sizes. Ask how colours are checked within an order, and request sample boards so your team can see them under your own kitchen lighting. Rice husk is a natural material, so tone can vary slightly between batches; we work to your colour reference within each order and will be honest about what can be held.</p></div></div>
+
+  <div class="note"><h3 style="margin-top:0">Food-contact documentation</h3>
+  <p style="margin-bottom:0">Our boards are SGS-tested for food contact. If your tender asks for specific reports or statements, tell us which ones and we will send the documents we hold. We state what the reports say and do not claim certifications we do not have.</p></div>
+</div></section>
+""" + cta("Setting up a colour-coded range?",
+    "Ask for the spec sheet and sample photos so your team can check the colours and sizes that fit your HACCP plan.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_WHOLESALE, "btn ghost")], d="../")
+
+PAGES.append(("blog/colour-coded-boards-haccp.html",
+    "Colour-Coded Chopping Boards in a HACCP Kitchen | Kaixin",
+    "How colour-coded chopping boards support HACCP food-safety systems: a practical colour plan and what to check when buying boards for commercial kitchens.",
+    "colour coded chopping boards HACCP, HACCP chopping board colours, colour coding food prep boards UK, commercial kitchen chopping boards",
+    "blog/colour-coded-boards-haccp.html",
+    [article_schema("Colour-Coded Boards in a HACCP Kitchen",
+        WWW + "blog/colour-coded-boards-haccp.html",
+        "A practical colour-coding plan for commercial kitchens and what to check when buying boards.", date="2026-12-04"),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Food Safety","blog/colour-coded-boards-haccp.html")])],
+    haccp_body, 1, "colours7"))
+
 # ================= WRITE ALL FILES =================
 def w(path, content):
     full = os.path.join(ROOT, path)
@@ -953,6 +1122,12 @@ llms="""# __COMPANY__ - Rice Husk Chopping Boards
 ## Guides
 - [Rice Husk vs Bamboo vs Wood vs Plastic](__WWW__guides/rice-husk-vs-bamboo-vs-wood-vs-plastic.html): material comparison for buyers.
 - [Chopping Board vs Cutting Board](__WWW__guides/chopping-board-vs-cutting-board.html): regional wording for UK, AU and NZ listings.
+
+## Blog
+- [Blog index](__WWW__blog/index.html): care and cleaning, sizing in cm, and colour-coded boards for HACCP kitchens.
+- [How to Look After a Rice Husk Chopping Board](__WWW__blog/caring-for-rice-husk-chopping-board.html): washing, drying and storage guidance.
+- [Choosing the Right Chopping Board Size](__WWW__blog/choosing-chopping-board-size.html): common sizes in cm and custom options.
+- [Colour-Coded Boards in a HACCP Kitchen](__WWW__blog/colour-coded-boards-haccp.html): colour plan and buying checks.
 
 ## Company
 - [Customisation](__WWW__customisation.html): Pantone colour, logo, packaging and custom shape. MOQ from 500 pcs.
