@@ -962,7 +962,7 @@ care_body = """<section class="page-head"><div class="container">
   <div class="split"><div><h2 style="margin-top:0">Daily care is simple</h2>
   <p>A rice husk board needs no special treatment. After use, rinse it under warm water with a little mild washing-up liquid and a soft cloth or sponge. The dense surface does not hold on to moisture the way an end-grain wooden board can, so a quick wash and a dry with a clean towel is normally enough.</p>
   <ul class="checklist"><li><span class="ck">&#10003;</span><span>Wash with warm water and mild washing-up liquid after each session</span></li><li><span class="ck">&#10003;</span><span>Dry upright or lay flat in a well-ventilated spot</span></li><li><span class="ck">&#10003;</span><span>For a deeper clean, a standard dishwasher cycle is acceptable</span></li></ul></div>
-  <div class="media"><img src="../assets/img/warm/rinse.jpg" alt="Rice husk chopping board rinsed under running water" loading="lazy"></div></div>
+  <div class="media"><img src="../assets/img/warm/blog-easy-clean.png" alt="Rice husk chopping board rinsed under running water" loading="lazy"></div></div>
 
   <h2>Habits that keep a board in good shape</h2>
   <p>A few small steps make a visible difference over months of use. Avoid leaving a board standing in standing water, and keep it away from direct heat sources such as a hob or a hot oven tray. Use a separate board for raw meat and ready-to-eat food, even when both boards are the same material &mdash; colour coding makes that easy to enforce.</p>
@@ -1046,7 +1046,7 @@ haccp_body = """<section class="page-head"><div class="container">
   <div class="split"><div><h2 style="margin-top:0">Why colour coding works</h2>
   <p>In a busy kitchen, a written rule is easy to forget and hard to check. A colour makes the rule visible: the board itself tells the user which task it belongs to. Colour-coded boards are a common control in HACCP-based food-safety systems, reducing the chance of raw and ready-to-eat food crossing paths.</p>
   <ul class="checklist"><li><span class="ck">&#10003;</span><span>Give each food group a fixed colour and train the whole team on it</span></li><li><span class="ck">&#10003;</span><span>Store boards so the colour stays visible at the point of use</span></li><li><span class="ck">&#10003;</span><span>Keep spare boards of each colour so a worn board can be swapped out</span></li></ul></div>
-  <div class="media"><img src="../assets/img/warm/colours-7.png" alt="Colour-coded rice husk chopping boards" loading="lazy"></div></div>
+  <div class="media"><img src="../assets/img/warm/blog-colour-range.png" alt="Colour-coded rice husk chopping boards" loading="lazy"></div></div>
 
   <h2>A practical colour plan</h2>
   <div class="compare-wrap"><table class="spec-table">
