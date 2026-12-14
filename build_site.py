@@ -46,7 +46,7 @@ IMAGES = {
     "texture":      "assets/img/warm/feature-texture.png", # honeycomb texture feature
     "care":         "assets/img/warm/feature-care.png",    # care / dishwasher feature
     "dishwasher":   "assets/img/warm/dishwasher-249.jpg",  # dishwasher-safe care band: user-supplied 249.png (local crop, no English title)
-    "rinse":        "assets/img/warm/rinse.jpg",           # quick-rinse care band
+    "rinse":        "assets/img/warm/rinse-clean.jpg",     # quick-rinse care band: user-supplied Hea8a147...png (local crop, no English/icons)
     "hang":         "assets/img/warm/hang-232.jpg",        # hanging-hole storage band: user-supplied 232.png (local crop, no English title)
     "texture_close":"assets/img/warm/texture-closeup.png", # texture close-up
     "feature_round":     "assets/img/warm/feature-round.jpg",     # rounded corners + groove edge
