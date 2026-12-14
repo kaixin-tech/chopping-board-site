@@ -35,6 +35,7 @@ WEB3FORMS_KEY = "ceeee624-45c7-4edd-93eb-5f4cee63b54a"
 IMAGES = {
     "hero":         "assets/img/warm/hero.jpg",            # full-bleed homepage hero
     "story":        "assets/img/warm/story-board.jpg",     # arched story image
+    "story_home":   "assets/img/warm/story-board-269.jpg", # homepage story: user-supplied 269.png (local crop, no English title)
     "prep_tomato":  "assets/img/warm/prep-tomato.png",     # chopping scene, tomato
     "prep_cucumber":"assets/img/warm/prep-cucumber.png",   # chopping scene, cucumber
     "prep_close":   "assets/img/warm/prep-close.png",      # close prep scene
@@ -289,7 +290,7 @@ home_body = """
     <p>The soft honeycomb texture grips as you chop, the raised groove keeps juices where they belong, and the gentle colours settle beautifully into any kitchen.</p>
     <div class="sig">Designed for the everyday moments that matter.</div>
   </div>
-  <div class="story-img"><img src="{{IMG:story}}" alt="Rice husk chopping board with fresh peppers"></div>
+  <div class="story-img"><img src="{{IMG:story_home}}" alt="Rice husk chopping board with fresh vegetables on a kitchen worktop"></div>
 </section>
 
 <section class="promise">
