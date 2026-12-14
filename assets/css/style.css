@@ -255,7 +255,7 @@ footer a:hover{color:var(--terra-d)}
 .form-ok{display:none;background:var(--sage-soft);color:var(--sage-d);font-weight:600;
   padding:14px 18px;border-radius:12px;margin-bottom:20px;font-size:14px}
 .info-item .ic{color:var(--terra)}
-.contact-aside h2{font-size:36px;font-weight:800;color:var(--ink);line-height:1.1}
+.contact-aside h1,.contact-aside h2{font-size:36px;font-weight:800;color:var(--ink);line-height:1.1}
 
 /* ---------- WHATSAPP FLOAT ---------- */
 .wa-float{position:fixed;right:20px;bottom:22px;z-index:80;width:54px;height:54px;
