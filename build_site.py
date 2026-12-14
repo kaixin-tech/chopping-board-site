@@ -57,6 +57,9 @@ IMAGES = {
     "custom_factory":    "assets/img/warm/custom-factory.jpg",    # custom-grid factory shot
     "colours7":     "assets/img/warm/colours-7.png",       # four colour range (wide)
     "colours4":     "assets/img/warm/colours-4.png",       # four colour range
+    "colours_home": "assets/img/warm/colours-snow-red.jpg", # homepage colours split: user-supplied real photo (local crop)
+    "colours_gold": "assets/img/warm/colours-snow-gold.jpg", # real photo: single warm-tone board
+    "colours_sage": "assets/img/warm/colours-snow-sage.jpg", # real photo: two green-tone boards
     "lifestyle1":   "assets/img/warm/lifestyle-sushi.jpg", # lifestyle scene
     "lifestyle2":   "assets/img/warm/lifestyle-sandwich.jpg",
     "oem":          "assets/img/warm/oem.png",             # OEM / customisation
@@ -262,11 +265,11 @@ home_body = """
   <img class="hero-bg" src="{{IMG:hero}}" alt="Rice husk chopping board with fresh ingredients in a warm kitchen">
   <div class="hero-shade"></div>
   <div class="hero-inner">
-    <span class="eyebrow">Rice Husk &middot; Made for Everyday</span>
-    <h1>A warmer way<br>to <span class="warm">prepare.</span></h1>
-    <p>Bring nature's warmth into your kitchen. Naturally antibacterial, gentle on knives, and made from rice husk &mdash; a by-product of rice farming. Good for the food you make, and the world you make it in.</p>
+    <span class="eyebrow">Colour-Coded Rice Husk Boards &middot; For UK Kitchens</span>
+    <h1>Colour-coded prep,<br>made <span class="warm">natural.</span></h1>
+    <p>Build a kitchen that works in colour. Our coloured rice husk chopping boards can be made to your Pantone reference, in a soft palette that suits modern foodservice and retail ranges. BPA-free, plastic-free and reusable &mdash; with SGS-tested food-contact material.</p>
     <div class="hero-btns">
-      <a class="btn light" href="#boards">Explore the Board</a>
+      <a class="btn light" href="products/coloured-rice-husk-chopping-board.html">Explore Coloured Boards</a>
       <a class="btn ghost on-dark" href="contact.html">Send an Inquiry</a>
     </div>
     <div class="hero-stats">
@@ -297,23 +300,23 @@ home_body = """
 </section>
 
 <section class="sec" id="range" style="background:var(--white)"><div class="container">
-  <div class="sec-head"><div class="kicker">The Range</div><h2>One material,<br><em>four ways to prep.</em></h2>
-  <p class="sec-sub">Natural, coloured and anti-slip boards &mdash; all pressed from the same rice husk fibre. Choose the surface and grip that fits your range, then make it yours with colour and packaging.</p></div>
+  <div class="sec-head"><div class="kicker">The Range</div><h2>One material,<br><em>colour-coded four ways.</em></h2>
+  <p class="sec-sub">Coloured boards lead the range &mdash; made to your Pantone reference for colour-coded kitchens and own-label lines. Natural, silicone-ring and anti-slip dots boards are pressed from the same rice husk fibre, so the whole family stays consistent.</p></div>
   <div class="cards">
-    <a class="card" href="products/natural-rice-husk-chopping-board.html"><div class="thumb"><span class="badge">Best Seller</span><img src="{{IMG:card_natural}}" alt="Natural rice husk chopping board with fresh orange" loading="lazy"></div><div class="body"><h3>Natural Rice Husk Board</h3><p>Two sizes, natural husk colour, a dense knife-friendly surface. The everyday board for retail and foodservice.</p><span class="more">View details &rarr;</span></div></a>
-    <a class="card" href="products/coloured-rice-husk-chopping-board.html"><div class="thumb"><span class="badge">Custom Colour</span><img src="{{IMG:card_colour}}" alt="Coloured rice husk chopping boards" loading="lazy"></div><div class="body"><h3>Coloured / Pantone Board</h3><p>Any Pantone colour, three sizes, juice groove and hanging hole. Built for colour-coded kitchens and own-label ranges.</p><span class="more">View details &rarr;</span></div></a>
+    <a class="card" href="products/coloured-rice-husk-chopping-board.html"><div class="thumb"><span class="badge">Featured Range</span><img src="{{IMG:card_colour}}" alt="Coloured rice husk chopping boards in a soft palette" loading="lazy"></div><div class="body"><h3>Coloured / Pantone Board</h3><p>Made to your Pantone reference, three sizes, juice groove and hanging hole. Built for colour-coded kitchens and own-label ranges.</p><span class="more">View details &rarr;</span></div></a>
+    <a class="card" href="products/natural-rice-husk-chopping-board.html"><div class="thumb"><span class="badge">Natural Tone</span><img src="{{IMG:card_natural}}" alt="Natural rice husk chopping board with fresh orange" loading="lazy"></div><div class="body"><h3>Natural Rice Husk Board</h3><p>Two sizes, natural husk colour, a dense knife-friendly surface. The everyday board for retail and foodservice.</p><span class="more">View details &rarr;</span></div></a>
     <a class="card" href="products/silicone-ring-chopping-board.html"><div class="thumb"><span class="badge">Anti-Slip Ring</span><img src="{{IMG:card_ring}}" alt="Continuous non-slip silicone ring on the board underside" loading="lazy"></div><div class="body"><h3>Silicone Ring Board</h3><p>A continuous silicone ring on the underside grips the worktop for stable, controlled cutting.</p><span class="more">View details &rarr;</span></div></a>
     <a class="card" href="products/silicone-dots-chopping-board.html"><div class="thumb"><span class="badge">Anti-Slip Dots</span><img src="{{IMG:card_dots}}" alt="Four corner anti-slip silicone inserts on the board underside" loading="lazy"></div><div class="body"><h3>Anti-Slip Dots Board</h3><p>Four curved silicone bars at the back corners &mdash; a stable base that stays put on the worktop.</p><span class="more">View details &rarr;</span></div></a>
   </div>
 </div></section>
 
 <section class="colours" id="colours">
-  <div class="cap"><div class="kicker" style="color:var(--terra-d)">A Colour for Every Home</div>
-    <h2>Made to match<br>your kitchen.</h2>
-    <p>From warm natural to soft blush, sky blue and beyond. Pick from our palette, or have boards made to your Pantone reference.</p>
+  <div class="cap"><div class="kicker" style="color:var(--terra-d)">Colour-Coded Kitchens</div>
+    <h2>A soft palette,<br>made <em>your</em> way.</h2>
+    <p>Warm terracotta, deep red, soft sage and natural husk tones &mdash; pick from our palette, or have boards made to your Pantone reference for a colour-coded kitchen. Colours are checked under controlled light so every board in one order stays consistent. As rice husk is a natural material, tone can vary a little between batches.</p>
     <a class="btn" href="customisation.html" style="margin-top:22px">Explore Colours</a>
   </div>
-  <div class="pic"><img src="{{IMG:colours7}}" alt="Four rice husk chopping board colour options" loading="lazy"></div>
+  <div class="pic"><img src="{{IMG:colours_home}}" alt="Coloured rice husk chopping boards in warm and red tones" loading="lazy"></div>
 </section>
 
 <section class="band"><div class="band-img"><img src="{{IMG:rinse}}" alt="Rinsing a rice husk chopping board under running water" loading="lazy"></div>
@@ -372,11 +375,11 @@ home_body = """
     "Send Your Inquiry", "contact.html")
 
 PAGES.append(("index.html",
-    "Rice Husk Chopping Boards Manufacturer &amp; Wholesale | Kaixin",
-    "Rice husk chopping boards from a specialist manufacturer. Natural, coloured and anti-slip boards, custom Pantone colours and OEM packaging. MOQ from 500 pcs. SGS-tested, BPA-free.",
-    "rice husk chopping board, rice husk cutting board manufacturer, wholesale chopping board, custom Pantone chopping board, eco chopping board supplier UK, rice husk board OEM",
+    "Coloured Rice Husk Chopping Boards | Pantone Colour-Coded | Kaixin",
+    "Coloured rice husk chopping boards made to your Pantone reference for colour-coded kitchens. Soft palette, three sizes, juice groove and custom OEM packaging. Natural and anti-slip boards too. MOQ 500 pcs. SGS-tested, BPA-free.",
+    "coloured rice husk chopping board, colour coded chopping boards, Pantone chopping board, coloured chopping board UK, rice husk chopping board wholesale, custom colour board OEM",
     "index.html",
-    [org_schema(), web_schema("Rice Husk Chopping Boards Manufacturer & Wholesale", WWW, "Specialist manufacturer of rice husk chopping boards for retail brands and kitchenware distributors.")],
+    [org_schema(), web_schema("Coloured Rice Husk Chopping Boards & Pantone Colour Matching", WWW, "Specialist manufacturer of coloured and functional rice husk chopping boards for UK retail brands, foodservice and kitchenware distributors.")],
     home_body, 0, "hero"))
 
 # ===== PRODUCT PAGE HELPER =====
@@ -932,6 +935,7 @@ blog_index_body = """<section class="page-head"><div class="container">
     <a class="card" href="caring-for-rice-husk-chopping-board.html"><div class="thumb"><img src="{{IMG:care}}" alt="Rice husk chopping board being rinsed clean" loading="lazy"></div><div class="body"><div class="kicker">Care &amp; Cleaning</div><h3>How to Look After a Rice Husk Chopping Board</h3><p>Daily washing, a standard dishwasher cycle, and the few habits that keep a board flat and fresh.</p><span class="card-more">Read the article &rarr;</span></div></a>
     <a class="card" href="choosing-chopping-board-size.html"><div class="thumb"><img src="{{IMG:custom_dimensions}}" alt="Rice husk chopping boards in different sizes" loading="lazy"></div><div class="body"><div class="kicker">Sizing</div><h3>Choosing the Right Chopping Board Size</h3><p>How to match board dimensions to kitchen tasks, packaging and shelf space, with sizes in cm.</p><span class="card-more">Read the article &rarr;</span></div></a>
     <a class="card" href="colour-coded-boards-haccp.html"><div class="thumb"><img src="{{IMG:colours7}}" alt="Colour-coded rice husk chopping boards" loading="lazy"></div><div class="body"><div class="kicker">Food Safety</div><h3>Colour-Coded Boards in a HACCP Kitchen</h3><p>Why colour coding works, how to set up a practical system, and what buyers should check before ordering.</p><span class="card-more">Read the article &rarr;</span></div></a>
+    <a class="card" href="building-a-coloured-board-range.html"><div class="thumb"><img src="{{IMG:colours_home}}" alt="Coloured rice husk chopping boards in warm red tones" loading="lazy"></div><div class="body"><div class="kicker">Colour &amp; Range</div><h3>Building a Coloured Chopping Board Range</h3><p>How to plan a colour palette across sizes, what to confirm on Pantone matching, and how to keep a range consistent.</p><span class="card-more">Read the article &rarr;</span></div></a>
   </div>
   <div class="note" style="margin-top:26px"><h3 style="margin-top:0">Buying for resale?</h3>
   <p style="margin-bottom:0">Alongside these notes, we can send the spec sheet, MOQ and sample photos for the natural, coloured and anti-slip boards. <a href="../contact.html">Send an inquiry</a> and we will reply in writing.</p></div>
@@ -943,8 +947,8 @@ blog_index_body = """<section class="page-head"><div class="container">
 
 PAGES.append(("blog/index.html",
     "Blog | Rice Husk Chopping Board Notes | Kaixin",
-    "Practical articles on rice husk chopping boards: care and cleaning, choosing sizes in cm, and colour-coded boards for HACCP kitchens. For UK, AU and NZ buyers.",
-    "rice husk chopping board blog, how to clean rice husk board, chopping board sizes cm, colour coded chopping boards HACCP",
+    "Practical articles on rice husk chopping boards: care and cleaning, choosing sizes in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range. For UK, AU and NZ buyers.",
+    "rice husk chopping board blog, how to clean rice husk board, chopping board sizes cm, colour coded chopping boards HACCP, coloured chopping board range",
     "blog/index.html",
     [web_schema("Blog - Rice Husk Chopping Board Notes", WWW + "blog/index.html", "Practical articles on rice husk chopping boards for retail and foodservice buyers."),
      breadcrumb([("Home","index.html"),("Blog","blog/index.html")])],
@@ -1081,6 +1085,57 @@ PAGES.append(("blog/colour-coded-boards-haccp.html",
      breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Food Safety","blog/colour-coded-boards-haccp.html")])],
     haccp_body, 1, "colours7"))
 
+# ---------- BLOG 4: BUILDING A COLOURED RANGE ----------
+range_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Blog</a> &nbsp;/&nbsp; Colour &amp; Range</div>
+  <div class="sec-head left"><div class="kicker">Colour &amp; Range</div>
+  <h1>Building a Coloured Chopping Board Range</h1>
+  <p class="sec-sub">A colour palette is easier to plan on paper than on a shelf. Here is how retail buyers and distributors put a coloured board range together, and what to confirm with the manufacturer before placing an order.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container prose">
+  <div class="split"><div><h2 style="margin-top:0">Start with the range, not the single board</h2>
+  <p>A coloured board sells as part of a set. Customers notice the palette first, then check the sizes and the price. If you are building a line for retail or foodservice, decide how many colours the range will carry and which sizes each colour needs before you ask for samples. A small, coherent palette is easier to merchandise than a wide one with uneven stock.</p>
+  <ul class="checklist"><li><span class="ck">&#10003;</span><span>Choose a core palette, then add seasonal or own-label colours around it</span></li><li><span class="ck">&#10003;</span><span>Keep the same size set available in each colour so the range stays easy to order</span></li><li><span class="ck">&#10003;</span><span>Check the colours together under the lighting your customers will see them in</span></li></ul></div>
+  <div class="media"><img src="../assets/img/warm/colours-snow-sage.jpg" alt="Two green-tone rice husk chopping boards photographed outdoors" loading="lazy"></div></div>
+
+  <h2>A palette that works across a kitchen</h2>
+  <p>Neutral and mid tones tend to sit comfortably next to each other on a shelf and in a kitchen. Warm amber, terracotta and a soft green give you contrast without making the range look busy. The exact shades are your decision; the table below is a starting point for discussion, not a fixed scheme.</p>
+  <div class="compare-wrap"><table class="spec-table">
+    <tr><th>Role in the range</th><th>Example tone</th><th>Why it is useful</th></tr>
+    <tr><td>Core neutral</td><td>Natural husk / warm amber</td><td>An easy entry colour that sits with most kitchen styles</td></tr>
+    <tr><td>Accent</td><td>Terracotta / deep red</td><td>Adds warmth and reads clearly as a distinct SKU</td></tr>
+    <tr><td>Cool contrast</td><td>Sage / muted green</td><td>Balances the warm tones and suits colour-coded prep</td></tr>
+    <tr><td>Own-label</td><td>Customer Pantone reference</td><td>Lets a brand match its packaging or house colour</td></tr>
+  </table></div>
+
+  <div class="split"><div class="media"><img src="../assets/img/warm/colours-snow-gold.jpg" alt="A warm amber rice husk chopping board photographed outdoors" loading="lazy"></div>
+  <div><h3>How colour matching actually works</h3>
+  <p>For an own-label range, send a Pantone reference and the manufacturer will work to that shade across the sizes in your order. Colours are checked under controlled light so boards within one order stay consistent. Rice husk is a natural material, so tone can vary a little between batches: an exact match to a Pantone chip, or to an earlier sample, cannot be guaranteed. If a shade is critical for your brand, agree the tolerance in writing before production starts.</p></div></div>
+
+  <h2>Practical checks before you order</h2>
+  <p>Colour decisions affect minimum quantities, lead time and how the range is packed. Confirm these points early so the plan you approve is the plan that can be made.</p>
+  <ul class="checklist"><li><span class="ck">&#10003;</span><span>Minimum order quantity is 500 pcs per colour per size, with a minimum of two colours per order</span></li><li><span class="ck">&#10003;</span><span>Ask to see sample boards under your own showroom or kitchen lighting</span></li><li><span class="ck">&#10003;</span><span>Confirm whether the colour runs through the board or is a surface finish</span></li><li><span class="ck">&#10003;</span><span>Agree carton counts and shelf footprint for each colour and size</span></li></ul>
+
+  <div class="note"><h3 style="margin-top:0">Documentation</h3>
+  <p style="margin-bottom:0">Our boards are SGS-tested for food contact. If your listing or tender asks for specific reports or statements, tell us which ones and we will send the documents we hold. We describe what the reports say and do not claim certifications we do not have.</p></div>
+</div></section>
+""" + cta("Planning a coloured range?",
+    "Ask for the spec sheet, MOQ and sample photos so your team can compare colours and sizes before you place an order.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_WHOLESALE, "btn ghost")], d="../")
+
+PAGES.append(("blog/building-a-coloured-board-range.html",
+    "Building a Coloured Chopping Board Range | Kaixin",
+    "How to plan a coloured chopping board range: choosing a palette, matching Pantone colours across sizes, and the checks to make before ordering for retail or foodservice.",
+    "coloured chopping board range, Pantone chopping board colours, colour palette chopping boards, wholesale coloured chopping boards UK",
+    "blog/building-a-coloured-board-range.html",
+    [article_schema("Building a Coloured Chopping Board Range",
+        WWW + "blog/building-a-coloured-board-range.html",
+        "Planning a coloured board range: palette, Pantone matching and pre-order checks.", date="2026-12-14"),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Colour & Range","blog/building-a-coloured-board-range.html")])],
+    range_body, 1, "colours_home"))
+
 # ================= WRITE ALL FILES =================
 def w(path, content):
     full = os.path.join(ROOT, path)
@@ -1103,7 +1158,7 @@ prio = {"index.html":("weekly","1.0"),"contact.html":("weekly","0.8"),
 urls=[]
 for path,*_ in PAGES:
     cf,pr=prio.get(path,("monthly","0.7"))
-    urls.append('  <url><loc>%s%s</loc><changefreq>%s</changefreq><priority>%s</priority><lastmod>2026-11-18</lastmod></url>'%(WWW,path,cf,pr))
+    urls.append('  <url><loc>%s%s</loc><changefreq>%s</changefreq><priority>%s</priority><lastmod>2026-12-14</lastmod></url>'%(WWW,path,cf,pr))
 w("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(urls)+"\n</urlset>\n")
 # llms.txt
 llms="""# __COMPANY__ - Rice Husk Chopping Boards
@@ -1124,10 +1179,11 @@ llms="""# __COMPANY__ - Rice Husk Chopping Boards
 - [Chopping Board vs Cutting Board](__WWW__guides/chopping-board-vs-cutting-board.html): regional wording for UK, AU and NZ listings.
 
 ## Blog
-- [Blog index](__WWW__blog/index.html): care and cleaning, sizing in cm, and colour-coded boards for HACCP kitchens.
+- [Blog index](__WWW__blog/index.html): care and cleaning, sizing in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range.
 - [How to Look After a Rice Husk Chopping Board](__WWW__blog/caring-for-rice-husk-chopping-board.html): washing, drying and storage guidance.
 - [Choosing the Right Chopping Board Size](__WWW__blog/choosing-chopping-board-size.html): common sizes in cm and custom options.
 - [Colour-Coded Boards in a HACCP Kitchen](__WWW__blog/colour-coded-boards-haccp.html): colour plan and buying checks.
+- [Building a Coloured Chopping Board Range](__WWW__blog/building-a-coloured-board-range.html): palette planning, Pantone matching and pre-order checks.
 
 ## Company
 - [Customisation](__WWW__customisation.html): Pantone colour, logo, packaging and custom shape. MOQ from 500 pcs.
