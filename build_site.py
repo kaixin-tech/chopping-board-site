@@ -52,12 +52,12 @@ IMAGES = {
     "feature_round":     "assets/img/warm/feature-round.jpg",     # rounded corners + groove edge
     "feature_hole":      "assets/img/warm/feature-hole.jpg",      # hanging hole detail
     "feature_honeycomb": "assets/img/warm/feature-honeycomb.jpg", # honeycomb surface detail
-    "material":     "assets/img/warm/material.png",        # rice husk material
+    "material":     "assets/img/warm/material.jpg",        # rice husk material (PNG->JPEG web optimisation, no visual change)
     "factory_machines": "assets/img/warm/factory-machines.png", # factory production machines (no text)
     "custom_dimensions": "assets/img/warm/custom-dimensions.jpg", # custom-grid size chart
     "custom_factory":    "assets/img/warm/custom-factory.jpg",    # custom-grid factory shot
     "colours7":     "assets/img/warm/colours-7.png",       # four colour range (wide)
-    "colours4":     "assets/img/warm/colours-4.png",       # four colour range
+    "colours4":     "assets/img/warm/colours-4.jpg",       # four colour range (PNG->JPEG web optimisation, no visual change)
     "colours_home": "assets/img/warm/colours-snow-red.jpg", # homepage colours split: user-supplied real photo (local crop)
     "colours_gold": "assets/img/warm/colours-snow-gold.jpg", # real photo: single warm-tone board
     "colours_sage": "assets/img/warm/colours-snow-sage.jpg", # real photo: two green-tone boards
@@ -900,7 +900,7 @@ contact_body = """<section class="sec" style="padding-top:40px"><div class="cont
     </form>
   </div>
   <div class="contact-aside">
-    <h2>Talk to us.</h2>
+    <h1>Talk to us.</h1>
     <p style="color:var(--ink2);margin:14px 0 26px">Prefer to write first? Message us on WhatsApp and we will send the spec sheet, MOQ and sample photos straight away. We communicate in writing and do not schedule calls.</p>
     <div class="info-item"><span class="ic">&#128172;</span><div><b>WhatsApp</b><a href="__WA__" target="_blank" rel="noopener">__WAN__</a></div></div>
     <div class="info-item"><span class="ic">&#9993;</span><div><b>Email</b><a href="mailto:__EMAIL__">__EMAIL__</a></div></div>
@@ -1005,7 +1005,7 @@ size_body = """<section class="page-head"><div class="container">
   <div class="split"><div><h2 style="margin-top:0">Start with the task</h2>
   <p>A board that is too small means ingredients end up on the worktop. One that is too large is awkward to lift, wash and store. Match the board to what it will actually do: a large board for family prep and carving, a mid-size board for everyday chopping, and a compact board for small kitchens, lunchboxes or serving.</p>
   <ul class="checklist"><li><span class="ck">&#10003;</span><span>Large boards suit batch prep, carving and shared kitchens</span></li><li><span class="ck">&#10003;</span><span>Mid-size boards cover everyday household use</span></li><li><span class="ck">&#10003;</span><span>Compact boards fit small worktops, caravans and serving duties</span></li></ul></div>
-  <div class="media"><img src="../assets/img/warm/colours-4.png" alt="Rice husk chopping boards in several sizes" loading="lazy"></div></div>
+  <div class="media"><img src="../assets/img/warm/colours-4.jpg" alt="Rice husk chopping boards in several sizes" loading="lazy"></div></div>
 
   <h2>A useful starting set in cm</h2>
   <div class="compare-wrap"><table class="spec-table">
