@@ -937,6 +937,7 @@ blog_index_body = """<section class="page-head"><div class="container">
     <a class="card" href="choosing-chopping-board-size.html"><div class="thumb"><img src="{{IMG:custom_dimensions}}" alt="Rice husk chopping boards in different sizes" loading="lazy"></div><div class="body"><div class="kicker">Sizing</div><h3>Choosing the Right Chopping Board Size</h3><p>How to match board dimensions to kitchen tasks, packaging and shelf space, with sizes in cm.</p><span class="card-more">Read the article &rarr;</span></div></a>
     <a class="card" href="colour-coded-boards-haccp.html"><div class="thumb"><img src="{{IMG:colours7}}" alt="Colour-coded rice husk chopping boards" loading="lazy"></div><div class="body"><div class="kicker">Food Safety</div><h3>Colour-Coded Boards in a HACCP Kitchen</h3><p>Why colour coding works, how to set up a practical system, and what buyers should check before ordering.</p><span class="card-more">Read the article &rarr;</span></div></a>
     <a class="card" href="building-a-coloured-board-range.html"><div class="thumb"><img src="{{IMG:colours_home}}" alt="Coloured rice husk chopping boards in warm red tones" loading="lazy"></div><div class="body"><div class="kicker">Colour &amp; Range</div><h3>Building a Coloured Chopping Board Range</h3><p>How to plan a colour palette across sizes, what to confirm on Pantone matching, and how to keep a range consistent.</p><span class="card-more">Read the article &rarr;</span></div></a>
+    <a class="card" href="what-is-a-rice-husk-chopping-board.html"><div class="thumb"><img src="{{IMG:hero}}" alt="Rice husk chopping board on a kitchen worktop" loading="lazy"></div><div class="body"><div class="kicker">Materials</div><h3>What Is a Rice Husk Chopping Board?</h3><p>What the board is made from, how it is pressed, and the four board types to choose between.</p><span class="card-more">Read the article &rarr;</span></div></a>
   </div>
   <div class="note" style="margin-top:26px"><h3 style="margin-top:0">Buying for resale?</h3>
   <p style="margin-bottom:0">Alongside these notes, we can send the spec sheet, MOQ and sample photos for the natural, coloured and anti-slip boards. <a href="../contact.html">Send an inquiry</a> and we will reply in writing.</p></div>
@@ -948,8 +949,8 @@ blog_index_body = """<section class="page-head"><div class="container">
 
 PAGES.append(("blog/index.html",
     "Blog | Rice Husk Chopping Board Notes | Kaixin",
-    "Practical articles on rice husk chopping boards: care and cleaning, choosing sizes in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range. For UK, AU and NZ buyers.",
-    "rice husk chopping board blog, how to clean rice husk board, chopping board sizes cm, colour coded chopping boards HACCP, coloured chopping board range",
+    "Practical articles on rice husk chopping boards: what the board is made from, care and cleaning, choosing sizes in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range. For UK, AU and NZ buyers.",
+    "rice husk chopping board blog, what is a rice husk chopping board, how to clean rice husk board, chopping board sizes cm, colour coded chopping boards HACCP, coloured chopping board range",
     "blog/index.html",
     [web_schema("Blog - Rice Husk Chopping Board Notes", WWW + "blog/index.html", "Practical articles on rice husk chopping boards for retail and foodservice buyers."),
      breadcrumb([("Home","index.html"),("Blog","blog/index.html")])],
@@ -1137,6 +1138,65 @@ PAGES.append(("blog/building-a-coloured-board-range.html",
      breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Colour & Range","blog/building-a-coloured-board-range.html")])],
     range_body, 1, "colours_home"))
 
+# ---------- BLOG 5: WHAT IS A RICE HUSK CHOPPING BOARD ----------
+intro_body = """<section class="page-head"><div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> &nbsp;/&nbsp; <a href="index.html">Blog</a> &nbsp;/&nbsp; Materials</div>
+  <div class="sec-head left"><div class="kicker">Materials</div>
+  <h1>What Is a Rice Husk Chopping Board?</h1>
+  <p class="sec-sub">Rice husk is the outer shell removed during rice milling. Here is what that shell becomes as a chopping board, how the board is made, and what buyers should check before adding one to a range.</p></div>
+</div></section>
+
+<section class="sec" style="background:var(--white)"><div class="container prose">
+  <div class="split"><div><h2 style="margin-top:0">A board made from a milling by-product</h2>
+  <p>Rice husk is the dry, protective layer around a grain of rice. It is separated from the grain during milling and, in many producing regions, was historically treated as waste. A rice husk chopping board is made by cleaning that husk, combining it with a food-grade starch binder, and pressing the mixture under heat into a solid board. The result is a rigid, plant-based board intended for everyday food preparation.</p>
+  <p>Because the husk is a natural material, each board carries a slightly different tone and fleck pattern. That variation is part of the product, not a fault. It also means a board cannot be expected to match a Pantone chip or an earlier sample exactly; if a shade matters to your brand, agree the tolerance in writing before production.</p></div>
+  <div class="media"><img src="../assets/img/warm/material.jpg" alt="Close view of rice husk fibre used to make the board" loading="lazy"></div></div>
+
+  <h2>What goes into the board</h2>
+  <p>The formulation is deliberately simple. Buyers who need to describe a product to retailers or caterers often want the component list in plain terms before they ask for test reports.</p>
+  <div class="compare-wrap"><table class="spec-table">
+    <tr><th>Element</th><th>What it is</th><th>Why it is there</th></tr>
+    <tr><td>Rice husk</td><td>Cleaned, ground husk from rice milling</td><td>The main body of the board; gives structure and a natural look</td></tr>
+    <tr><td>Starch binder</td><td>Food-grade starch-based binder</td><td>Holds the fibre together during pressing</td></tr>
+    <tr><td>Heat and pressure</td><td>Moulding process</td><td>Forms a dense, stable board that holds its shape in use</td></tr>
+    <tr><td>Finish</td><td>Smoothed surface and rounded edges</td><td>A board that is comfortable to chop on and easy to wipe clean</td></tr>
+  </table></div>
+  <p>The boards are BPA-free and made without a plastic resin binder. They are intended for repeated use, not as a single-use or disposable item.</p>
+
+  <div class="split"><div class="media"><img src="../assets/img/warm/feature-moulded.png" alt="Moulded edge and surface of a rice husk chopping board" loading="lazy"></div>
+  <div><h3>How the board behaves in daily use</h3>
+  <p>A pressed rice husk board is firm under the knife without being so hard that it dulls blades quickly. It does not absorb water in the way an untreated wooden board can, so it wipes clean after prep and can go through a standard dishwasher cycle. For a commercial kitchen, the practical points are usually knife feel, cleaning time and whether the board stays flat after repeated washing.</p>
+  <p>As with any natural-fibre board, avoid leaving it standing in water or in direct heat for long periods. Normal washing and drying is enough for routine care; the fuller instructions are in our <a href="caring-for-rice-husk-chopping-board.html">care and cleaning guide</a>.</p></div></div>
+
+  <h2>The board types available</h2>
+  <p>Once the material is understood, the choice is usually about format and colour rather than a different recipe. These are the four board types in this range, each with a dedicated spec sheet and photo set.</p>
+  <ul class="checklist">
+    <li><span class="ck">&#10003;</span><span><a href="../products/natural-rice-husk-chopping-board.html">Natural rice husk board</a> &mdash; the original tone, for brands that want a plain plant-based board</span></li>
+    <li><span class="ck">&#10003;</span><span><a href="../products/coloured-rice-husk-chopping-board.html">Coloured rice husk board</a> &mdash; made to a Pantone reference for own-label and colour-coded sets</span></li>
+    <li><span class="ck">&#10003;</span><span><a href="../products/silicone-ring-chopping-board.html">Silicone ring board</a> &mdash; adds a gripping ring for boards used on busy worktops</span></li>
+    <li><span class="ck">&#10003;</span><span><a href="../products/silicone-dots-chopping-board.html">Anti-slip dots board</a> &mdash; discreet dots under the board to reduce movement during prep</span></li>
+  </ul>
+  <p>Sizes are listed in cm across the product pages, and custom dimensions can be discussed for larger programmes. The <a href="choosing-chopping-board-size.html">size guide</a> explains how to match dimensions to kitchen tasks and shelf space.</p>
+
+  <div class="note"><h3 style="margin-top:0">Documents and claims</h3>
+  <p style="margin-bottom:0">Our boards are SGS-tested for food contact. If your listing or tender needs specific reports, tell us which ones and we will send the documents we hold. We describe what the reports say and do not claim certifications we do not have. For a side-by-side look at other materials, see the <a href="../guides/rice-husk-vs-bamboo-vs-wood-vs-plastic.html">material comparison guide</a>.</p></div>
+</div></section>
+""" + cta("Want the spec sheet?",
+    "Ask for the spec sheet, MOQ and sample photos for the board types above &mdash; we will send them by email so your team can review them in writing.",
+    [("Send Inquiry", "contact.html", "btn"),
+     ("Ask on WhatsApp", WA_PRESET_NATURAL, "btn ghost")], d="../")
+
+PAGES.append(("blog/what-is-a-rice-husk-chopping-board.html",
+    "What Is a Rice Husk Chopping Board? | Kaixin",
+    "What a rice husk chopping board is made from and how it is pressed: husk fibre, starch binder and finish, plus the four board types and the checks buyers should make before ordering.",
+    "what is a rice husk chopping board, rice husk board material, rice husk fibre board, how rice husk boards are made, rice husk chopping board UK",
+    "blog/what-is-a-rice-husk-chopping-board.html",
+    [article_schema("What Is a Rice Husk Chopping Board?",
+        WWW + "blog/what-is-a-rice-husk-chopping-board.html",
+        "The material, making process and board types behind a rice husk chopping board.", date="2026-12-22"),
+     breadcrumb([("Home","index.html"),("Blog","blog/index.html"),("Materials","blog/what-is-a-rice-husk-chopping-board.html")])],
+    intro_body, 1, "material"))
+
 # ================= WRITE ALL FILES =================
 def w(path, content):
     full = os.path.join(ROOT, path)
@@ -1159,7 +1219,7 @@ prio = {"index.html":("weekly","1.0"),"contact.html":("weekly","0.8"),
 urls=[]
 for path,*_ in PAGES:
     cf,pr=prio.get(path,("monthly","0.7"))
-    urls.append('  <url><loc>%s%s</loc><changefreq>%s</changefreq><priority>%s</priority><lastmod>2026-12-14</lastmod></url>'%(WWW,path,cf,pr))
+    urls.append('  <url><loc>%s%s</loc><changefreq>%s</changefreq><priority>%s</priority><lastmod>2026-12-22</lastmod></url>'%(WWW,path,cf,pr))
 w("sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"\n".join(urls)+"\n</urlset>\n")
 # llms.txt
 llms="""# __COMPANY__ - Rice Husk Chopping Boards
@@ -1180,11 +1240,12 @@ llms="""# __COMPANY__ - Rice Husk Chopping Boards
 - [Chopping Board vs Cutting Board](__WWW__guides/chopping-board-vs-cutting-board.html): regional wording for UK, AU and NZ listings.
 
 ## Blog
-- [Blog index](__WWW__blog/index.html): care and cleaning, sizing in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range.
+- [Blog index](__WWW__blog/index.html): materials, care and cleaning, sizing in cm, colour-coded boards for HACCP kitchens, and planning a coloured board range.
 - [How to Look After a Rice Husk Chopping Board](__WWW__blog/caring-for-rice-husk-chopping-board.html): washing, drying and storage guidance.
 - [Choosing the Right Chopping Board Size](__WWW__blog/choosing-chopping-board-size.html): common sizes in cm and custom options.
 - [Colour-Coded Boards in a HACCP Kitchen](__WWW__blog/colour-coded-boards-haccp.html): colour plan and buying checks.
 - [Building a Coloured Chopping Board Range](__WWW__blog/building-a-coloured-board-range.html): palette planning, Pantone matching and pre-order checks.
+- [What Is a Rice Husk Chopping Board?](__WWW__blog/what-is-a-rice-husk-chopping-board.html): material, making process and the four board types.
 
 ## Company
 - [Customisation](__WWW__customisation.html): Pantone colour, logo, packaging and custom shape. MOQ from 500 pcs.
